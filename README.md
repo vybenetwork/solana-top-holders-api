@@ -50,7 +50,7 @@ Get from clone to running app in a few commands:
 
 ```bash
 git clone https://github.com/vybenetwork/solana-top-holders-api.git
-cd solana-top-token-holders-and-whales-api
+cd solana-top-holders-api
 npm install
 cp .env.example .env
 # Edit .env and set VYBE_API_KEY=your_api_key_here
@@ -181,7 +181,7 @@ All Vybe requests use a shared client (`src/api/index.ts`) with timeouts, retrie
 
 ```bash
 git clone https://github.com/vybenetwork/solana-top-holders-api.git
-cd solana-top-token-holders-and-whales-api
+cd solana-top-holders-api
 ```
 
 ### 2. Install dependencies
@@ -220,7 +220,7 @@ The console prints a Cloudflare Tunnel URL when available.
 ## Project Structure
 
 ```text
-solana-top-token-holders-and-whales-api/
+solana-top-holders-api/
 ├── .env.example
 ├── package.json
 ├── tsconfig.json
