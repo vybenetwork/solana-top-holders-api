@@ -9,7 +9,7 @@ Source: https://solana-top-holders-api.vybenetwork.com/
 
 Track whale wallets and holder concentration with the Vybe Solana API: SPL and Token-2022 top holders, supply tiers, labeled entities, cohorts and exports.
 
-VybeTop holders
+Vybe Top holders
 
 ## Holder concentration for one mint
 
@@ -19,15 +19,15 @@ Sort the holder list and export it. Labeled owners are called out from the holde
 
 ### Endpoints Used:
 
-- Top Token Holders API `GET /v4/tokens/{mintAddress}/top-holders`
+- Top Token Holders API `GET /v4/tokens/{mintAddress}/top-holders``
 
-- Token Details API `GET /v4/tokens/{mintAddress}`
+- Token Details API `GET /v4/tokens/{mintAddress}``
 
-- Historical Trades API `GET /v4/trades`
+- Historical Trades API `GET /v4/trades``
 
-- Labeled Programs API `GET /v4/programs/labeled-program-accounts`
+- Labeled Programs API `GET /v4/programs/labeled-program-accounts``
 
-- Top Token Traders API `GET /v4/wallets/top-traders`
+- Top Token Traders API `GET /v4/wallets/top-traders``
 
 ### Supply share
 
