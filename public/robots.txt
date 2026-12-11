@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://solana-top-holders-api.vybenetwork.com/sitemap.xml
 # LLM Information: https://solana-top-holders-api.vybenetwork.com/llms.txt
+# LLM Full: https://solana-top-holders-api.vybenetwork.com/llms-full.txt
