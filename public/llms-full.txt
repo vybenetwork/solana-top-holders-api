@@ -1,0 +1,130 @@
+# Solana Top Holders API
+
+> This file is the text of the site in one place. For the short index, use llms.txt.
+
+> Track whale wallets and holder concentration with the Vybe Solana API: SPL and Token-2022 top holders, supply tiers, labeled entities, cohorts and exports.
+
+# Solana Top Holders API
+Source: https://solana-top-holders-api.vybenetwork.com/
+
+Track whale wallets and holder concentration with the Vybe Solana API: SPL and Token-2022 top holders, supply tiers, labeled entities, cohorts and exports.
+
+VybeTop holders
+
+## Holder concentration for one mint
+
+This free demo showcases the holder endpoints. Enter a mint and it ranks wallets by share of supply, with top 10 and top 100 concentration. The first page can include up to a thousand holder rows.
+
+Sort the holder list and export it. Labeled owners are called out from the holder rows, separate from wallets with no name. A free API key on Vybe is enough to start. Paid plans raise the rate limit.
+
+### Endpoints Used:
+
+- Top Token Holders API `GET /v4/tokens/{mintAddress}/top-holders`
+
+- Token Details API `GET /v4/tokens/{mintAddress}`
+
+- Historical Trades API `GET /v4/trades`
+
+- Labeled Programs API `GET /v4/programs/labeled-program-accounts`
+
+- Top Token Traders API `GET /v4/wallets/top-traders`
+
+### Supply share
+
+Each row is a wallet and the percent of supply it holds.
+
+### Concentration
+
+Top 10 and top 100 shares are summed from the holder list.
+
+### Labeled owners
+
+Known owner names on the holder rows are split out from plain wallets.
+
+### Sort and export
+
+Sort the list by supply share and export the rows you loaded.
+
+Also answered here
+
+### What does a holder lookup return?
+
+Wallets ranked by share of supply, plus token details for the mint you look up and sort.
+
+### How do I get a Vybe API key?
+
+Generate a free API key on Vybe. A free key starts your first calls. Paid plans raise the rate limit.
+
+### Is Top Token Holders on the free plan?
+
+Yes. The Free plan includes Top Token Holders, the lowest tier. A free key can call it.
+
+## Remote Filters
+
+## Token Stats & Metadata
+
+## Supply & Holder Charts
+
+## Top Wallets vs Circulating Supply
+
+—
+
+### Share Of Circulating Supply
+
+ⓘ
+Slice size is each rank bucket’s share of circulating supply (top 10, 11–100, optional 101–N when limit ≥
+250); the remainder is all other holders. Percentages match the donut slices.
+
+#### Methodology
+
+—
+
+#### Scope
+
+—
+
+### Supply Concentration (Fetched Cohort)
+
+Each row’s % of circulating supply comes from the API. The bars are running sums of those percentages for the top
+k ranks (after your sort). Anything not in your fetched list is simply the rest of circulation—the same idea
+as comparing the token’s circulating total to the balances you see in the table.
+
+### Cohort Distribution & Labeled Groups
+
+Histograms count fetched rows by holder % band and USD band (not the full chain). The right column lists the top
+labeled entity groups by combined supply for this fetch.
+
+#### Holders By % Of Supply (Fetched Rows)
+
+Count of wallets in each per-holder % band among the rows returned for the current limit and page.
+
+#### Holders By USD Position Size
+
+Count of fetched rows by wallet USD value (Vybe mark).
+
+#### Top 20 Labeled Groups By Combined Supply
+
+First token of Vybe labels groups rows; top 20 + Other labeled.
+
+## Labeled vs Unlabeled Supply
+
+—
+
+### Share Of Circulating Supply
+
+ⓘ
+Labeled, anonymous, outside top-N shares; tier-card bands.
+
+#### Methodology
+
+—
+
+#### Scope
+
+—
+
+## Top Token Holders
+
+### Top Holders
+
+## Error
