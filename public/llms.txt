@@ -31,8 +31,3 @@ The demo page is free to use. Top Token Holders is on the Free plan, the lowest 
 - [Historical Trades API](https://docs.vybenetwork.com/reference/get_trade_data_program_v4.md)
 - [Labeled Programs API](https://docs.vybenetwork.com/reference/get_known_program_accounts_v4.md)
 - [Top Token Traders API](https://docs.vybenetwork.com/reference/get_top_traders_v4.md)
-
-## Markdown
-
-- [Home](https://solana-top-holders-api.vybenetwork.com/index.md): Markdown version of this page.
-- [Full content](https://solana-top-holders-api.vybenetwork.com/llms-full.txt): This page and its docs links in one file.
