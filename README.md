@@ -18,7 +18,7 @@ This repository demonstrates how to use the Vybe Solana **Top Holders** API to f
 - Group **labeled entities** (Vybe names/labels) into rollups
 - Pull **recent trades** and **top traders** as optional context
 
-Try the live demo: [`https://solana-top-holders-api.vybenetwork.com`](https://solana-top-holders-api.vybenetwork.com?utm_source=top-holders-api-readme&utm_medium=referral)
+Try the live demo: [https://solana-top-holders-api.vybenetwork.com](https://solana-top-holders-api.vybenetwork.com?utm_source=top-holders-api-readme&utm_medium=referral)
 
 Use this project as a reference implementation or starter kit for building Solana holder dashboards, token distribution explorers, whale-monitoring tools, and compliance/forensics workflows powered by Vybe’s high-performance Solana data APIs.
 
@@ -69,7 +69,7 @@ Then open **http://localhost:3000**, enter a token mint, and click **Load Holder
 | `TUNNEL` | No | Set to `1` to run behind a Cloudflare Tunnel (requires `cloudflared`) | `1` |
 | `TRADES_LOG` | No | Set to `1` to log `/api/trades` request URLs to `trades-requests.log` | `1` |
 
-Get your API key at [`https://vybe.fyi/api-pricing`](https://vybe.fyi/api-pricing?utm_source=top-holders-api-readme&utm_medium=referral).
+Get your API key at [https://vybe.fyi/api-pricing](https://vybe.fyi/api-pricing?utm_source=top-holders-api-readme&utm_medium=referral).
 
 ---
 
